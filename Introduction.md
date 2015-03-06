@@ -8,14 +8,11 @@ Some useful links!
 1. [Useful link 1](http://torin.is.homo.com/index_fi.php)
 2. [Useful link 2](http://torin.is.homo.com/index_fi.php)
 3. [Useful link 3](http://torin.is.homo.com/index_fi.php)
+***
+
 
 ## About Orakel
 
 
-
-
-
-
  
-[here](https://github.com/RicochetSoftware/Orakel/wiki/Introduction)
-
+[here](https://trello.com/b/848sAYmT/orakel)
