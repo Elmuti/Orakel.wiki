@@ -6,7 +6,9 @@ Whether you are interested in making a game with Orakel, just want to know how i
 
 Some useful links!
 [Useful link 1](http://torin.is.homo.com/index_fi.php)
+
 [Useful link 2](http://torin.is.homo.com/index_fi.php)
+
 [Useful link 3](http://torin.is.homo.com/index_fi.php)
 
 ## About Orakel
