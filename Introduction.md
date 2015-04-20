@@ -2,6 +2,8 @@
 
 ## Welcome to the Orakel Wiki!
 
+# THIS WIKI IS NOT YET WRITTEN
+
 Whether you are interested in making a game with Orakel, just want to know how it all works, or maybe just passing by, you've come to the right place!
 
 **Some useful links!**
