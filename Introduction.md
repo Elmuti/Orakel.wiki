@@ -6,9 +6,9 @@ Whether you are interested in making a game with Orakel, just want to know how i
 
 **Some useful links!**
 
-- [Useful link 1](http://torin.is.homo.com/index_gb.php)                   
-- [Useful link 2](http://torin.is.homo.com/index_gb.php)                
-- [Useful link 3](http://torin.is.homo.com/index_gb.php)
+- [Useful link 1](http://www.com)                   
+- [Useful link 2](http://www.com)                
+- [Useful link 3](http://www.com)
 
 
 
